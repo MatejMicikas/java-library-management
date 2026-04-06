@@ -1,3 +1,5 @@
+package com.example.library;
+
 import com.example.library.model.Book;
 import com.example.library.service.LibraryService;
 import org.junit.jupiter.api.BeforeEach;
